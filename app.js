@@ -389,15 +389,15 @@
     /* 푸터 */
     ctx.strokeStyle = 'rgba(201,169,120,0.22)';
     ctx.beginPath();
-    ctx.moveTo(200, CARD_H - 180);
-    ctx.lineTo(CARD_W - 200, CARD_H - 180);
+    ctx.moveTo(200, CARD_H - 212);
+    ctx.lineTo(CARD_W - 200, CARD_H - 212);
     ctx.stroke();
     ctx.fillStyle = '#c9a978';
     ctx.font = '600 32px ' + sans;
-    ctx.fillText('Made by EROUN · @eroun_office', CARD_W / 2, CARD_H - 118);
+    ctx.fillText('Made by EROUN · @eroun_office', CARD_W / 2, CARD_H - 148);
     ctx.fillStyle = 'rgba(239,232,217,0.55)';
     ctx.font = '400 24px ' + sans;
-    ctx.fillText('알려지지 않은 영웅들을 기억하는 시간', CARD_W / 2, CARD_H - 72);
+    ctx.fillText('알려지지 않은 영웅들을 기억하는 시간', CARD_W / 2, CARD_H - 110);
 
     return canvas;
   }
