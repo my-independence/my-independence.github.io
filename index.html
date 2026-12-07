@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내 안의 독립운동가 — 알려지지 않은 영웅들을 기억하는 시간</title>
+<meta name="description" content="10개의 상황 질문으로 만나는 나와 닮은 독립운동가. 28분의 실존 독립운동가를 국가보훈부·한국민족문화대백과사전 사료로 확인해 소개하는 무료 공익 웹앱.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="canonical" href="https://my-independence.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://my-independence.github.io/">
+<meta property="og:title" content="내 안의 독립운동가">
+<meta property="og:description" content="알려지지 않은 영웅들을 기억하는 시간. 28분의 독립운동가 중 나와 닮은 사람은 누구일까.">
+<meta property="og:site_name" content="내 안의 독립운동가 · EROUN">
+<meta property="og:image" content="https://my-independence.github.io/assets/og-cover.png">
+<meta property="og:image:alt" content="내 안의 독립운동가 — 알려지지 않은 영웅들을 기억하는 시간">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="내 안의 독립운동가">
+<meta name="twitter:description" content="알려지지 않은 영웅들을 기억하는 시간. 28분의 독립운동가 중 나와 닮은 사람은 누구일까.">
+<meta name="twitter:image" content="https://my-independence.github.io/assets/og-cover.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0b'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23c9a978' stroke-width='2'/%3E%3Cpath d='M32 18v28M24 26h16M22 38h20' stroke='%23c9a978' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#/" aria-label="내 안의 독립운동가 홈">
+      <span class="dot" aria-hidden="true"></span>
+      <b>내 안의 독립운동가</b>
+      <span>EROUN · 03</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <button type="button" data-nav="quiz">테스트</button>
+      <button type="button" data-nav="archive">아카이브</button>
+    </nav>
+  </div>
+</header>
+
+<main id="app">
+
+  <!-- 랜딩 -->
+  <section class="view active" id="view-landing" aria-labelledby="landing-title">
+    <div class="landing">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow"><i aria-hidden="true"></i>EROUN ARCHIVE · 독립운동가 28인</span>
+          <h1 class="title" id="landing-title">내 안의 <em>독립운동가</em></h1>
+          <p class="subtitle">알려지지 않은 영웅들을 기억하는 시간</p>
+          <p class="desc">
+            1919년의 어느 봄, 당신이라면 어떤 선택을 했을까요. 열 개의 질문이 지나면,
+            이름조차 잘 알려지지 않은 28분의 독립운동가 중 당신과 가장 닮은 사람을 만나게 됩니다.
+          </p>
+          <div class="cta-row">
+            <button type="button" class="btn primary" data-nav="quiz">테스트 시작하기 <span class="arrow" aria-hidden="true">→</span></button>
+            <button type="button" class="btn" data-nav="archive">전체 인물 아카이브 보기</button>
+          </div>
+        </div>
+
+        <aside class="plate" aria-label="아카이브 소개">
+          <div class="seal" aria-hidden="true">
+            <svg width="76" height="76" viewBox="0 0 64 64" fill="none" stroke="#c9a978" stroke-width="1.1">
+              <circle cx="32" cy="32" r="30" opacity=".38"/>
+              <circle cx="32" cy="32" r="26" opacity=".18"/>
+              <path d="M32 16v26M23 24h18M21 32h22M25 40h14"/>
+              <path d="M22 48h20M27 51.5h10" opacity=".8"/>
+            </svg>
+          </div>
+          <p class="cap">기록되지 않은 이름들</p>
+          <p class="quote">“독립은 정신으로<br>이루어지느니라.”</p>
+          <p class="who">남자현 · 1872–1933 · 건국훈장 대통령장</p>
+          <div class="stats">
+            <div><b>28</b><span>독립운동가</span></div>
+            <div><b>7</b><span>분야</span></div>
+            <div><b>100%</b><span>사료 확인</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 테스트 -->
+  <section class="view" id="view-quiz" aria-labelledby="quiz-title">
+    <div class="quiz">
+      <div class="wrap">
+        <div class="quiz-head">
+          <span class="quiz-step">1919 — 1931 · 상황 선택</span>
+          <span class="quiz-count" id="quiz-count">01 / 10</span>
+        </div>
+        <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><i id="quiz-bar" style="width:0%"></i></div>
+        <div class="q-wrap">
+          <p class="q-scene" id="quiz-scene"></p>
+          <h1 class="q-title" id="quiz-title"></h1>
+          <div class="opts" id="quiz-opts"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 결과 -->
+  <section class="view" id="view-result" aria-labelledby="result-name">
+    <div class="result">
+      <div class="wrap">
+        <div class="result-grid" id="result-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 아카이브 -->
+  <section class="view" id="view-archive" aria-labelledby="archive-title">
+    <div class="archive">
+      <div class="wrap">
+        <div class="archive-head">
+          <div>
+            <h1 id="archive-title">전체 인물 아카이브</h1>
+            <p>이름이 덜 알려진 28분의 기록. 분야로 찾고, 이름이나 키워드로 검색해 보세요.</p>
+          </div>
+          <label class="search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="archive-search" placeholder="이름 · 키워드 검색 (예: 의열단)" aria-label="인물 검색">
+          </label>
+        </div>
+
+        <div class="chips" id="archive-chips" role="group" aria-label="분야 필터"></div>
+        <p class="count-line" id="archive-count"></p>
+        <div class="grid" id="archive-grid"></div>
+        <p class="empty" id="archive-empty" hidden>해당하는 인물이 없습니다. 다른 키워드로 찾아보세요.</p>
+
+        <div class="src-box" style="margin-top:34px">
+          <span class="org">국가보훈부 공훈전자사료관</span>
+          각 인물의 서훈 훈격과 공적은 국가보훈부 공훈전자사료관에서 직접 확인하실 수 있습니다.
+          <a href="https://e-gonghun.mpva.go.kr" target="_blank" rel="noopener">e-gonghun.mpva.go.kr 바로가기 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-brand">Made by <b>EROUN</b> · 이로운사무소</div>
+    <div class="foot-links">
+      <a href="https://www.instagram.com/eroun_office/" target="_blank" rel="noopener">@eroun_office</a>
+      <a href="mailto:eroun.office.official@gmail.com">eroun.office.official@gmail.com</a>
+      <a href="https://e-gonghun.mpva.go.kr" target="_blank" rel="noopener">국가보훈부 공훈전자사료관</a>
+    </div>
+    <p class="foot-note">
+      이 페이지는 광고 없이 운영되는 무료 공익 콘텐츠입니다. 인물의 성명·생몰년·서훈·공적은
+      한국학중앙연구원 한국민족문화대백과사전 항목과 국가보훈부 공훈전자사료관 기록을 직접 확인해 작성했으며,
+      두 사료의 기록이 다른 경우 생몰년은 백과사전 항목을, 서훈 연도는 국가보훈부 공훈전자사료관 기록을 따랐습니다. 확인된 어록만 인용했고, 사진은 사용하지 않았습니다.
+      인물 카드의 ‘국가보훈부에서 찾아보기’ 버튼을 누르면 공훈전자사료관의 해당 인물 검색 결과가 새 창으로 열립니다.
+    </p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="sheet" id="sheet"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="figures.js"></script>
+<script src="quiz.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
