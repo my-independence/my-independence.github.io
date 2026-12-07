@@ -91,12 +91,16 @@
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   }
 
-  $$('[data-nav]').forEach(function (el) {
-    el.addEventListener('click', function () {
-      var target = el.getAttribute('data-nav');
-      if (target === 'quiz') { state.answers = []; state.step = 0; }
-      location.hash = '#/' + target;
-    });
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('[data-nav]') : null;
+    if (!el) return;
+    var target = el.getAttribute('data-nav');
+    if (target === 'quiz') { state.answers = []; state.step = 0; }
+    if (location.hash === '#/' + target && target === 'quiz') {
+      startQuiz();
+      return;
+    }
+    location.hash = '#/' + target;
   });
 
   /* ---------- 테스트 ---------- */
