@@ -113,13 +113,36 @@ python tools/verify.py --match
 - 공훈전자사료관 버튼: 새 창에서 해당 인물 검색 결과(1건) 표시 확인
 - 스크린샷: `preview/01~06`, `preview/07-mpva-search.png`, `preview/11~14`, `preview/00-all-share-cards.png`(28명 카드 일람)
 
-## 7. 이후 배포 (사용자 결정 사항)
+**라이브 검증 (2026-12-08, https://my-independence.github.io/)** — 같은 흐름을 배포된 주소에서 다시 통과했습니다.
 
-이 작업에서는 로컬 완성본만 만들었고 **원격 저장소에 푸시하지 않았습니다.**
-배포를 결정하시면 정적 호스팅(GitHub Pages 등)에 이 폴더를 그대로 올리면 됩니다.
-- 별도 빌드 과정 없음, 서버 사이드 로직 없음(모두 클라이언트)
-- 공유 카드의 링크는 배포 도메인 기준으로 자동 생성됩니다
-- 배포 시 `<link rel="canonical">`만 추가하면 됩니다. OG 이미지는 `assets/og-cover.png`(1200×630)로 이미 연결해 두었습니다.
+- 모바일 390×844 · 데스크톱 1280×800 렌더링 정상, 가로 넘침 0px
+- 테스트 10문항 완주 → 결과(권기옥), 응답에서 계산한 인물과 일치
+- 공유 카드 1080×1920 PNG 생성 · `내안의독립운동가_권기옥.png` 다운로드 · 링크 복사
+- 아카이브 전체 28명 / 의열·무장 8명 / 여성 11명 / ‘의열단’ 검색 5명 / 빈 결과 안내
+- 공유 링크 직접 진입(`#/result/na-seokju?a=…`) 정상
+- 국가보훈부 버튼: 새 창에서 공훈전자사료관 검색 결과 표시(박자혜 확인)
+- 콘솔 오류 0건 · 페이지 오류 0건 · 실패한 네트워크 요청 0건
+- 배포 메타: canonical·og:url = `https://my-independence.github.io/`, og:image = `…/assets/og-cover.png`(200, 67KB)
+
+## 7. 배포 (라이브)
+
+**라이브 주소: https://my-independence.github.io/**
+
+- 호스팅: GitHub Pages (조직 `my-independence`의 org pages 저장소 `my-independence/my-independence.github.io`, `main` 브랜치 루트)
+- 별도 빌드 과정 없음, 서버 사이드 로직 없음(모두 클라이언트). Jekyll 처리를 건너뛰도록 배포본에 `.nojekyll`을 둡니다.
+- 배포본에는 웹앱 실행 파일(`index.html`, `styles.css`, `figures.js`, `quiz.js`, `app.js`, `assets/`, `README.md`, `SOURCES.md`)만 올립니다. `preview/`·`tools/`는 로컬 검증 산출물이라 저장소에 넣지 않습니다.
+- 배포용 메타는 `index.html`의 `<link rel="canonical">`·`og:url`·`og:image`(`https://my-independence.github.io/assets/og-cover.png`, 1200×630)·`twitter:image`에 절대 URL로 들어가 있습니다.
+- 공유 카드의 링크는 접속 도메인 기준으로 자동 생성됩니다.
+
+수정 사항을 올릴 때:
+
+```bash
+# 클린 배포 폴더를 만들어 푸시 (예시)
+mkdir -p /tmp/deploy && cd /tmp/deploy
+git clone https://github.com/my-independence/my-independence.github.io.git .
+# 변경된 웹앱 파일만 복사한 뒤
+git add -A && git commit -m "수정 내용" && git push origin main
+```
 
 ## 8. 데이터를 수정할 때
 
